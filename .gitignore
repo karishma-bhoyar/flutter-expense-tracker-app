@@ -1,0 +1,25 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Android signing credentials
+*.jks
+*.keystore
+key.properties
+
+# Local configuration
+android/local.properties.dart_tool/
+.flutter-plugins-dependencies
+.dart_tool/
+.flutter-plugins-dependencies
+.idea/
+build/
+*.iml
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+android/local.properties
